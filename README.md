@@ -31,4 +31,4 @@ Python 3.11 or newer. No packages, logins or API keys required.
 
 The [12 tests](test_examples.py) cover incomplete input, repeated events, conflicting records and calendar edge cases.
 
-[Basketball box score audit](https://github.com/AkisGk/basketball-boxscore-audit) · [LinkedIn](https://www.linkedin.com/in/adamantios-gkaravelas-918467279/)
+[Basketball box score audit](https://github.com/AdamGkaravelas/basketball-boxscore-audit) · [LinkedIn](https://www.linkedin.com/in/adamantios-gkaravelas-918467279/)
